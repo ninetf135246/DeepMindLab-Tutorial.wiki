@@ -20,7 +20,7 @@ return factory.createLevelApi{
 [level scripts](https://github.com/deepmind/lab/tree/master/game_scripts/levels) <br/>
 
 ### Factory
-In factory scripts, we build the base of our game, including map, textures, pick up items, etc.  <br/>
+In factory scripts, we build the base of our game, including map, textures, pickup items, etc.  <br/>
 [factory scripts](https://github.com/deepmind/lab/tree/master/game_scripts/factories)
 <br/><br/><br/>
 
