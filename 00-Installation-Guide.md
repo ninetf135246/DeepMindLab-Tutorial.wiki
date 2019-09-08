@@ -1,4 +1,4 @@
-### (Optional) Create a VirtualBox Ubuntu 16.04 env
+### (Optional) Create a VirtualBox Ubuntu 16.04 or 18.04 env
 If you don't have 64-bit environment: [solution](http://www.fixedbyvonnie.com/2014/11/virtualbox-showing-32-bit-guest-versions-64-bit-host-os/#.W0XZnNIzaUl)
 
 ### Install Bazel
@@ -12,7 +12,7 @@ Use Bazel custom APT repository [download link](https://docs.bazel.build/version
 
 ### Python 3
 #### Virtual env pip
-1. Replace `python.BUILD` in `lab/` with [this](https://github.com/ninetf135246/DeepMindLab-Tutorial/blob/master/00_install_guide/python.BUILD) `python.BUILD` if you are using a virtual environment such as conda or virtualenv
+1. Replace `python.BUILD` in `lab/` with [this](https://github.com/ninetf135246/DeepMindLab-Tutorial/blob/master/00_installation_guide/python.BUILD) `python.BUILD` if you are using a virtual environment such as conda or virtualenv
 2. Execute the scripts below:
 ```bash
 $ cd lab
@@ -22,7 +22,7 @@ $ pip install /tmp/dmlab_pkg/DeepMind_Lab-1.0-py3-none-any.whl --force-reinstall
 ```
 If you failed the first script, please check the following:
 1. Make sure numpy is installed in the virtual environment
-2. The paths in `python.BUILD` is correct in your machine (Please check the [comments](https://github.com/ninetf135246/DeepMindLab-Tutorial/blob/master/00_install_guide/python.BUILD) for further information)
+2. The paths in `python.BUILD` is correct in your machine (Please check the [comments](https://github.com/ninetf135246/DeepMindLab-Tutorial/blob/master/00_installation_guide/python.BUILD) for further information)
 3. Clean bazel cache before any retry
 ``` bash
 # clean cache
@@ -37,7 +37,7 @@ bazel run :game -- -l seekavoid_arena_01 -s logToStdErr=true
 ```
 
 #### python
-Please use the [script](https://github.com/ninetf135246/DeepMindLab-Tutorial/blob/master/00_install_guide/test.py) to test if the python 3 installation is working fine
+Please use the [script](https://github.com/ninetf135246/DeepMindLab-Tutorial/blob/master/00_installation_guide/test.py) to test if the python 3 installation is working fine
 ```
 python test.py <env_name> <out_figure>
 python test.py seekavoid_arena_01 sk.png
