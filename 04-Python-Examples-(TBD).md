@@ -1,0 +1,1 @@
+Here we provide examples of how to use python to control agents in DeepMind Lab. 
